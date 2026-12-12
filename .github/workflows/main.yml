@@ -1,0 +1,14 @@
+name: Quest Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out game
+        uses: actions/checkout@v4
+
+      - name: Show project files
+        run: ls -la
