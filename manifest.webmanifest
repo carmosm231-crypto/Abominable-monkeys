@@ -1,0 +1,19 @@
+
+{
+  "name": "Abominable Monkeys",
+  "short_name": "Abominable Monkeys",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07051a",
+  "theme_color": "#07051a",
+  "icons": [
+    {
+      "src": "./IMG_1268.png",
+      "type": "image/png"
+    },
+    {
+      "src": "./IMG_1269.png",
+      "type": "image/png"
+    }
+  ]
+}
