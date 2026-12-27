@@ -1,1 +1,25 @@
-
+{
+  "packageId": "com.abominablemonkeys.game",
+  "host": "carmosm231-crypto.github.io",
+  "name": "Abominable Monkeys",
+  "launcherName": "Abominable",
+  "display": "standalone",
+  "themeColor": "#07051a",
+  "themeColorDark": "#07051a",
+  "navigationColor": "#07051a",
+  "backgroundColor": "#07051a",
+  "enableNotifications": false,
+  "startUrl": "/Abominable-monkeys/",
+  "iconUrl": "https://carmosm231-crypto.github.io/Abominable-monkeys/IMG_1268.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "android.keystore",
+    "alias": "android"
+  },
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "isMetaQuest": true,
+  "webManifestUrl": "https://carmosm231-crypto.github.io/Abominable-monkeys/manifest.webmanifest",
+  "fullScopeUrl": "https://carmosm231-crypto.github.io/Abominable-monkeys/",
+  "minSdkVersion": 24
+}
