@@ -18,7 +18,7 @@
   },
   "appVersion": "1.0.0",
   "appVersionCode": 1,
-  "isMetaQuest": true,
+  "horizonOSAppMode": "2D",
   "webManifestUrl": "https://carmosm231-crypto.github.io/Abominable-monkeys/manifest.webmanifest",
   "fullScopeUrl": "https://carmosm231-crypto.github.io/Abominable-monkeys/",
   "minSdkVersion": 24
