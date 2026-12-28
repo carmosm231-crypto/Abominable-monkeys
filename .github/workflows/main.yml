@@ -19,6 +19,3 @@ jobs:
 
       - name: Install Meta Quest Bubblewrap
         run: npm install --global @meta-quest/bubblewrap-cli
-
-      - name: Check Bubblewrap
-        run: bubblewrap --version
