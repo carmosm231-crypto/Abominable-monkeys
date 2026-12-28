@@ -22,11 +22,16 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Install Meta Quest Bubblewrap
         run: npm install --global @meta-quest/bubblewrap-cli
 
-      - name: Check Java
-        run: java --version
+      - name: Configure Bubblewrap dependencies
+        run: |
+          mkdir -p "$HOME/.bubblewrap"
+          printf '{"jdkPath":"%s","androidSdkPath":"%s"}\n' "$JAVA_HOME" "$ANDROID_HOME" > "$HOME/.bubblewrap/config.json"
 
       - name: Configure Bubblewrap
-        run: bubblewrap update --manifest=".github/workflows/twa-manifest.json" --skipVersionUpgrade
+        run: bubblewrap update --manifest=".github/workflows" --skipVersionUpgrade
