@@ -19,3 +19,5 @@ jobs:
 
       - name: Install Meta Quest Bubblewrap
         run: npm install --global @meta-quest/bubblewrap-cli
+      - name: Configure Bubblewrap
+            run: bubblewrap update --manifest=".github/workflows/twa-manifest.json" --skipVersionUpgrade
