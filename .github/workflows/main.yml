@@ -35,4 +35,4 @@ jobs:
           printf '{"jdkPath":"%s","androidSdkPath":"%s"}\n' "$JAVA_HOME" "$ANDROID_HOME" > "$HOME/.bubblewrap/config.json"
 
       - name: Configure Bubblewrap
-        run: bubblewrap update --manifest=".github/workflows" --skipVersionUpgrade
+        run: bubblewrap update --manifest=".github/workflows/twa-manifest.json" --skipVersionUpgrade
